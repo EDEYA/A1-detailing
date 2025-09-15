@@ -1,0 +1,89 @@
+{
+  "siteMeta": {
+    "title": "A1 Detailing Solutions",
+    "description": "Premium car detailing tutorials, product reviews, and expert techniques",
+    "logo": "assets/placeholder.svg",
+    "favicon": "assets/placeholder.svg"
+  },
+  "header": {
+    "navLinks": [
+      {"text": "Home", "url": "/"},
+      {"text": "Videos", "url": "/videos"},
+      {"text": "Channels", "url": "/channels"},
+      {"text": "Playlists", "url": "/playlists"},
+      {"text": "Community", "url": "/community"}
+    ],
+    "searchPlaceholder": "Search detailing tutorials..."
+  },
+  "videos": [
+    {
+      "id": "001",
+      "title": "How to Perform Paint Correction Like a Pro",
+      "thumbnail": "assets/placeholder.svg",
+      "duration": "15:22",
+      "uploadDate": "2023-10-15",
+      "views": "24K",
+      "channel": "A1 Detailing Experts",
+      "avatar": "assets/placeholder.svg",
+      "description": "Step-by-step guide to perfect paint correction using ceramic coatings",
+      "tags": ["paint correction", "ceramic coating", "polishing"],
+      "url": "view-videos.html#watch-001"
+    },
+    {
+      "id": "002",
+      "title": "Interior Detailing Masterclass",
+      "thumbnail": "assets/placeholder.svg",
+      "duration": "18:44",
+      "uploadDate": "2023-09-30",
+      "views": "18K",
+      "channel": "Detail Doctors",
+      "avatar": "assets/placeholder.svg",
+      "description": "Complete interior cleaning and protection techniques",
+      "tags": ["interior", "cleaning", "leather care"],
+      "url": "view-videos.html#watch-002"
+    }
+  ],
+  "channels": [
+    {
+      "id": "channel-1",
+      "name": "A1 Detailing Experts",
+      "subscribers": "125K",
+      "videosCount": "89",
+      "avatar": "assets/placeholder.svg",
+      "banner": "assets/placeholder.svg"
+    },
+    {
+      "id": "channel-2",
+      "name": "Detail Doctors",
+      "subscribers": "86K",
+      "videosCount": "54",
+      "avatar": "/avatars/detail-doctors.jpg",
+      "banner": "/banners/detail-doctors-banner.jpg"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "playlist-1",
+      "title": "Beginner Detailing Series",
+      "videoCount": "12",
+      "thumbnail": "assets/placeholder.svg",
+      "channel": "A1 Detailing Experts"
+    },
+    {
+      "id": "playlist-2",
+      "title": "Advanced Ceramic Coating Techniques",
+      "videoCount": "8",
+      "thumbnail": "assets/placeholder.svg",
+      "channel": "Detail Doctors"
+    }
+  ],
+  "footer": {
+      "copyright": "© 2025 A1 Detailing Solutions. All rights reserved.",
+    "links": [
+      {"text": "About", "url": "/about"},
+      {"text": "Privacy", "url": "/privacy"},
+      {"text": "Terms", "url": "/terms"},
+      {"text": "Contact", "url": "/contact"}
+    ]
+  }
+}
